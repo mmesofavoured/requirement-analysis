@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Requirement Analysis in Software Development
 
 ## 📌 Introduction
@@ -137,3 +138,7 @@ They ensure that the system meets business and user expectations.
 - Confirmation email must be sent to the user.
 
 If all these conditions are met, the feature is considered complete.
+=======
+# requirement-analysis
+requirement-analysis
+>>>>>>> d0e3f7ced9e1ad2e1e9780b41f358a43c76ba10c
